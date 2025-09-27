@@ -1,0 +1,182 @@
+[
+  {
+    "id": "email_001",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Atelier Crenn",
+    "snippet": "Thanks for your purchase at Atelier Crenn. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Atelier Crenn</h2><p>Pacific Heights</p><p>Transaction Date: Sep 21, 2025 at 8:30 PM</p><hr><div>Tasting Menu (2 guests) - $620.00</div><div>Wine Pairing - $180.00</div><div>Cocktails - $48.00</div><hr><div>Subtotal: $848.00</div><div>Tax: $76.32</div><div>Tip: $169.60</div><div><strong>Total: $1,093.92</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend001</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sat, 21 Sep 2025 20:30:00 -0700"]
+    }
+  },
+  {
+    "id": "email_002",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from State Bird Provisions",
+    "snippet": "Thanks for your purchase at State Bird Provisions. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>State Bird Provisions</h2><p>Fillmore District</p><p>Transaction Date: Sep 22, 2025 at 7:45 PM</p><hr><div>Dim Sum Style Dinner - $285.00</div><div>Craft Cocktails (4) - $68.00</div><div>Wine Bottle - $95.00</div><hr><div>Subtotal: $448.00</div><div>Tax: $40.32</div><div>Tip: $89.60</div><div><strong>Total: $577.92</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend002</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sun, 22 Sep 2025 19:45:00 -0700"]
+    }
+  },
+  {
+    "id": "email_003",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Benu Restaurant",
+    "snippet": "Thanks for your purchase at Benu Restaurant. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Benu Restaurant</h2><p>SOMA</p><p>Transaction Date: Sep 14, 2025 at 8:00 PM</p><hr><div>Chef's Tasting Menu - $198.00</div><div>Wine Pairing - $125.00</div><div>Additional Wine - $45.00</div><hr><div>Subtotal: $368.00</div><div>Tax: $33.12</div><div>Tip: $73.60</div><div><strong>Total: $474.72</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_weekend003</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sat, 14 Sep 2025 20:00:00 -0700"]
+    }
+  },
+  {
+    "id": "email_004",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Gary Danko",
+    "snippet": "Thanks for your purchase at Gary Danko. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Gary Danko</h2><p>Russian Hill</p><p>Transaction Date: Sep 15, 2025 at 7:30 PM</p><hr><div>5-Course Menu (2 guests) - $398.00</div><div>Wine Selection - $165.00</div><div>Champagne - $85.00</div><hr><div>Subtotal: $648.00</div><div>Tax: $58.32</div><div>Tip: $129.60</div><div><strong>Total: $835.92</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend004</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sun, 15 Sep 2025 19:30:00 -0700"]
+    }
+  },
+  {
+    "id": "email_005",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from The French Laundry",
+    "snippet": "Thanks for your purchase at The French Laundry. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>The French Laundry</h2><p>Yountville (Napa)</p><p>Transaction Date: Sep 8, 2025 at 7:00 PM</p><hr><div>Chef's Tasting Menu (2 guests) - $750.00</div><div>Wine Pairing (2) - $380.00</div><div>Additional Selections - $125.00</div><hr><div>Subtotal: $1,255.00</div><div>Tax: $113.00</div><div>Tip: $251.00</div><div><strong>Total: $1,619.00</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend005</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sat, 08 Sep 2025 19:00:00 -0700"]
+    }
+  },
+  {
+    "id": "email_006",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Saison Restaurant",
+    "snippet": "Thanks for your purchase at Saison Restaurant. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Saison Restaurant</h2><p>SOMA</p><p>Transaction Date: Sep 9, 2025 at 8:30 PM</p><hr><div>Tasting Menu - $398.00</div><div>Wine Pairing - $195.00</div><div>Cocktails - $52.00</div><hr><div>Subtotal: $645.00</div><div>Tax: $58.05</div><div>Tip: $129.00</div><div><strong>Total: $832.05</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_weekend006</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sun, 09 Sep 2025 20:30:00 -0700"]
+    }
+  },
+  {
+    "id": "email_007",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Quince Restaurant",
+    "snippet": "Thanks for your purchase at Quince Restaurant. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Quince Restaurant</h2><p>Jackson Square</p><p>Transaction Date: Sep 1, 2025 at 7:15 PM</p><hr><div>Seasonal Menu (2 guests) - $548.00</div><div>Wine Pairing - $225.00</div><div>Truffle Supplement - $85.00</div><hr><div>Subtotal: $858.00</div><div>Tax: $77.22</div><div>Tip: $171.60</div><div><strong>Total: $1,106.82</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend007</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sat, 01 Sep 2025 19:15:00 -0700"]
+    }
+  },
+  {
+    "id": "email_008",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Acquerello",
+    "snippet": "Thanks for your purchase at Acquerello. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Acquerello</h2><p>Polk Gulch</p><p>Transaction Date: Sep 2, 2025 at 8:00 PM</p><hr><div>Italian Tasting Menu - $285.00</div><div>Wine Pairing - $145.00</div><div>Aperitif - $38.00</div><hr><div>Subtotal: $468.00</div><div>Tax: $42.12</div><div>Tip: $93.60</div><div><strong>Total: $603.72</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_weekend008</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sun, 02 Sep 2025 20:00:00 -0700"]
+    }
+  },
+  {
+    "id": "email_009",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Michelin Star Sushi",
+    "snippet": "Thanks for your purchase at Michelin Star Sushi. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Omakase Sushi Bar</h2><p>Nob Hill</p><p>Transaction Date: Aug 26, 2025 at 7:45 PM</p><hr><div>Omakase Experience (2 guests) - $680.00</div><div>Sake Selection - $125.00</div><div>Premium Add-ons - $95.00</div><hr><div>Subtotal: $900.00</div><div>Tax: $81.00</div><div>Tip: $180.00</div><div><strong>Total: $1,161.00</strong></div><p>Payment Method: Amex ending in 7890</p><p>Transaction ID: sq_weekend009</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sat, 26 Aug 2025 19:45:00 -0700"]
+    }
+  },
+  {
+    "id": "email_010",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": ["your.email@gmail.com"],
+    "cc": [],
+    "subject": "Your receipt from Lazy Bear",
+    "snippet": "Thanks for your purchase at Lazy Bear. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Lazy Bear</h2><p>Mission District</p><p>Transaction Date: Aug 27, 2025 at 8:30 PM</p><hr><div>Communal Dining Experience - $325.00</div><div>Natural Wine Pairing - $155.00</div><div>Cocktails - $65.00</div><hr><div>Subtotal: $545.00</div><div>Tax: $49.05</div><div>Tip: $109.00</div><div><strong>Total: $703.05</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_weekend010</p></body></html>",
+      "headers": ["Content-Type:text/html; charset=\"UTF-8\"", "Date:Sun, 27 Aug 2025 20:30:00 -0700"]
+    }
+  }
+]

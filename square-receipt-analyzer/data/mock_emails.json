@@ -1,0 +1,262 @@
+[
+  {
+    "id": "email_001",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Blue Bottle Coffee",
+    "snippet": "Thanks for your purchase at Blue Bottle Coffee. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Blue Bottle Coffee</h2><p>Downtown SF</p><p>Transaction Date: Sep 23, 2025 at 8:15 AM</p><hr><div>New Orleans Iced Coffee - $4.75</div><div>Almond Croissant - $3.50</div><hr><div>Subtotal: $8.25</div><div>Tax: $0.74</div><div>Tip: $1.65</div><div><strong>Total: $10.64</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_12345</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Blue Bottle Coffee",
+        "Date:Mon, 23 Sep 2025 08:15:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_002",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Maya's Food Truck",
+    "snippet": "Thanks for your purchase at Maya's Food Truck. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Maya's Food Truck</h2><p>Mission District</p><p>Transaction Date: Sep 23, 2025 at 12:30 PM</p><hr><div>Carnitas Burrito - $12.00</div><div>Horchata - $3.50</div><hr><div>Subtotal: $15.50</div><div>Tax: $1.40</div><div>Tip: $3.10</div><div><strong>Total: $20.00</strong></div><p>Payment Method: Apple Pay</p><p>Transaction ID: sq_67890</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Maya's Food Truck",
+        "Date:Mon, 23 Sep 2025 12:30:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_003",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from The Local Bookstore",
+    "snippet": "Thanks for your purchase at The Local Bookstore. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>The Local Bookstore</h2><p>Castro District</p><p>Transaction Date: Sep 22, 2025 at 4:45 PM</p><hr><div>\"Klara and the Sun\" by Kazuo Ishiguro - $16.99</div><div>Bookmark - Golden Gate - $2.50</div><hr><div>Subtotal: $19.49</div><div>Tax: $1.75</div><div>Tip: $0.00</div><div><strong>Total: $21.24</strong></div><p>Payment Method: Mastercard ending in 8901</p><p>Transaction ID: sq_11111</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from The Local Bookstore",
+        "Date:Sun, 22 Sep 2025 16:45:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_004",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Ritual Coffee Roasters",
+    "snippet": "Thanks for your purchase at Ritual Coffee Roasters. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Ritual Coffee Roasters</h2><p>Hayes Valley</p><p>Transaction Date: Sep 22, 2025 at 7:20 AM</p><hr><div>Cortado - $4.25</div><hr><div>Subtotal: $4.25</div><div>Tax: $0.38</div><div>Tip: $0.85</div><div><strong>Total: $5.48</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_22222</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Ritual Coffee Roasters",
+        "Date:Sun, 22 Sep 2025 07:20:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_005",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Green Thumb Nursery",
+    "snippet": "Thanks for your purchase at Green Thumb Nursery. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Green Thumb Nursery</h2><p>Sunset District</p><p>Transaction Date: Sep 21, 2025 at 2:15 PM</p><hr><div>Snake Plant (Medium) - $28.00</div><div>Ceramic Pot - White - $15.50</div><div>Potting Soil - $8.99</div><hr><div>Subtotal: $52.49</div><div>Tax: $4.72</div><div>Tip: $0.00</div><div><strong>Total: $57.21</strong></div><p>Payment Method: Apple Pay</p><p>Transaction ID: sq_33333</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Green Thumb Nursery",
+        "Date:Sat, 21 Sep 2025 14:15:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_006",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Tartine Bakery",
+    "snippet": "Thanks for your purchase at Tartine Bakery. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Tartine Bakery</h2><p>Mission District</p><p>Transaction Date: Sep 21, 2025 at 9:30 AM</p><hr><div>Country Bread - $6.50</div><div>Morning Bun - $4.25</div><div>Coffee - House Blend - $3.50</div><hr><div>Subtotal: $14.25</div><div>Tax: $1.28</div><div>Tip: $2.85</div><div><strong>Total: $18.38</strong></div><p>Payment Method: Mastercard ending in 8901</p><p>Transaction ID: sq_44444</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Tartine Bakery",
+        "Date:Sat, 21 Sep 2025 09:30:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_007",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from The Corner Deli",
+    "snippet": "Thanks for your purchase at The Corner Deli. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>The Corner Deli</h2><p>SOMA</p><p>Transaction Date: Sep 20, 2025 at 1:45 PM</p><hr><div>Turkey & Avocado Sandwich - $11.50</div><div>Chips - Sea Salt - $2.25</div><div>Kombucha - Ginger - $4.50</div><hr><div>Subtotal: $18.25</div><div>Tax: $1.64</div><div>Tip: $3.65</div><div><strong>Total: $23.54</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_55555</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from The Corner Deli",
+        "Date:Fri, 20 Sep 2025 13:45:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_008",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Blue Bottle Coffee",
+    "snippet": "Thanks for your purchase at Blue Bottle Coffee. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Blue Bottle Coffee</h2><p>Downtown SF</p><p>Transaction Date: Sep 20, 2025 at 8:30 AM</p><hr><div>Cappuccino - $4.50</div><hr><div>Subtotal: $4.50</div><div>Tax: $0.41</div><div>Tip: $0.90</div><div><strong>Total: $5.81</strong></div><p>Payment Method: Apple Pay</p><p>Transaction ID: sq_66666</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Blue Bottle Coffee",
+        "Date:Fri, 20 Sep 2025 08:30:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_009",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Philz Coffee",
+    "snippet": "Thanks for your purchase at Philz Coffee. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Philz Coffee</h2><p>Mission District</p><p>Transaction Date: Sep 19, 2025 at 2:15 PM</p><hr><div>Mint Mojito Coffee (Large) - $5.25</div><div>Blueberry Muffin - $3.75</div><hr><div>Subtotal: $9.00</div><div>Tax: $0.81</div><div>Tip: $1.80</div><div><strong>Total: $11.61</strong></div><p>Payment Method: Mastercard ending in 8901</p><p>Transaction ID: sq_77777</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Philz Coffee",
+        "Date:Thu, 19 Sep 2025 14:15:00 -0700"
+      ]
+    }
+  },
+  {
+    "id": "email_010",
+    "sender": {
+      "name": "Square",
+      "email": "messenger@messaging.squareup.com"
+    },
+    "recipients": [
+      "your.email@gmail.com"
+    ],
+    "cc": [],
+    "subject": "Your receipt from Farm Fresh Market",
+    "snippet": "Thanks for your purchase at Farm Fresh Market. Here's your receipt.",
+    "payload": {
+      "partId": "",
+      "mimeType": "text/html",
+      "filename": "",
+      "content": "<html><body><div style='font-family: Arial, sans-serif;'><h2>Farm Fresh Market</h2><p>Farmers Market - Ferry Building</p><p>Transaction Date: Sep 19, 2025 at 10:00 AM</p><hr><div>Organic Apples (2 lbs) - $6.50</div><div>Fresh Sourdough Bread - $8.00</div><div>Local Honey (8 oz) - $12.00</div><div>Organic Kale Bundle - $4.50</div><hr><div>Subtotal: $31.00</div><div>Tax: $2.79</div><div>Tip: $0.00</div><div><strong>Total: $33.79</strong></div><p>Payment Method: Visa ending in 4532</p><p>Transaction ID: sq_88888</p></body></html>",
+      "headers": [
+        "Content-Type:text/html; charset=\"UTF-8\"",
+        "From:Square <messenger@messaging.squareup.com>",
+        "To:your.email@gmail.com",
+        "Subject:Your receipt from Farm Fresh Market",
+        "Date:Thu, 19 Sep 2025 10:00:00 -0700"
+      ]
+    }
+  }
+]
